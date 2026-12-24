@@ -21,7 +21,8 @@
 
 <p align="center">
   <a href="https://hy.tencent.ai/research/hy4-flash"><b>Official Website</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash"><b>GitHub</b></a>
+  <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash"><b>GitHub</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF"><b>GGUF</b></a>
 </p>
 
 ---
@@ -288,8 +289,8 @@ We provide [AngelSlim](https://github.com/tencent/AngelSlim), a more accessible,
 ### Inference Frameworks
 
 For production serving, we recommend using [vLLM](https://github.com/vllm-project/vllm) or [SGLang](https://docs.sglang.io/). Please refer to the recipes:
-- [Hy4 flash vLLM Recipe](https://recipes.vllm.ai/tencent/Hy41-flash)
-- [Hy4 flash SGLang Cookbook](https://docs.sglang.io/cookbook/autoregressive/Tencent/Hy4.1-flash)
+- [Hy4.1 flash vLLM Recipe](https://recipes.vllm.ai/tencent/Hy4.1-flash)
+- [Hy4.1 flash SGLang Cookbook](https://docs.sglang.io/cookbook/autoregressive/Tencent/Hy4.1-flash)
 
 #### vLLM
 

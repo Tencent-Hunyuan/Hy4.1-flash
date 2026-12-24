@@ -21,7 +21,8 @@
 
 <p align="center">
   <a href="https://hy.tencent.com/research/hy4-flash?langVersion=zh"><b>官方网站</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash"><b>GitHub</b></a>
+  <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash"><b>GitHub</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF"><b>GGUF</b></a>
 </p>
 
 ---
@@ -288,8 +289,8 @@ DFly2.1 是基于 [AngelSpec](https://github.com/Tencent/AngelSpec) 框架训练
 ### 推理框架
 
 对于生产环境部署，我们建议使用 [vLLM](https://github.com/vllm-project/vllm) 或 [SGLang](https://docs.sglang.io/)。请参考部署方案：
-- [Hy4 flash vLLM Recipe](https://recipes.vllm.ai/tencent/Hy41-flash)
-- [Hy4 flash SGLang Cookbook](https://docs.sglang.io/cookbook/autoregressive/Tencent/Hy4.1-flash)
+- [Hy4.1 flash vLLM Recipe](https://recipes.vllm.ai/tencent/Hy4.1-flash)
+- [Hy4.1 flash SGLang Cookbook](https://docs.sglang.io/cookbook/autoregressive/Tencent/Hy4.1-flash)
 
 
 
